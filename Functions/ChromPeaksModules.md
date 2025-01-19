@@ -10,7 +10,7 @@ It iterates through the `Modules`, extracts the corresponding chromatographic pe
 ---
 ## Code
 
-```
+```python
 import numpy as np
 def ChromPeaksModules(SummaryChromPeaks,Modules,minSpec=10):
     ChromPeaks=[]
