@@ -1,7 +1,4 @@
-* [[ChromPeaksModules.md]]
-## **Variables**
-
-
-## Output
+- [[Functions index]]
+- [[Variables index]]
 
 
